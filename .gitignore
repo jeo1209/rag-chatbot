@@ -1,0 +1,6 @@
+.env
+vector_db/
+data/pdfs/
+__pycache__/
+*.pyc
+.streamlit/
